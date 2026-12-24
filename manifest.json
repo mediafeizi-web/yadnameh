@@ -1,0 +1,21 @@
+{
+  "name": "دفتر یادداشت",
+  "short_name": "یادداشت",
+  "description": "یادداشت و برنامه‌ریزی روزانه، ساده و آفلاین",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "lang": "fa",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
